@@ -119,7 +119,7 @@ A full-featured web application that uses AI to automatically generate quiz ques
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/MrAbhisheq/QuizAI.git
    cd quiz-ai
    ```
 
